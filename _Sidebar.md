@@ -1,2 +1,1 @@
-* [[home]]
-* [[untitled]]
+* [ホームへ](https://github.com/quin001cunx/newRead/wiki)
