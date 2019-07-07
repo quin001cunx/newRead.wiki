@@ -1,1 +1,3 @@
-* [ホームへ](https://github.com/quin001cunx/newRead/wiki)
+* [[home]]
+  * [[settings]]
+    * [[options]]
